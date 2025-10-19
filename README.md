@@ -16,6 +16,8 @@ This project's instructions is led by [the-odin-project](https://www.theodinproj
 
 5. The design must be close to `output/design-full-screen.png`
 
+![output](./output/design-full-screen.png)
+
 6. The grid must occupy the full `viewport` height and width of the users browser, even in `mobile` screens.
 
 7. Users must be able to input the grid size as follows: `4x4`, `33x39`, `5x7`, `40x40`, etc.
